@@ -214,8 +214,8 @@
     },
     {
         "slug": "dawidd6/action-send-mail",
-        "tags": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15", "v16", "v17", "v18", "v19", "v20", "v21", "v22", "v23", "v24"],
-        "next": "v25"
+        "tags": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15", "v16", "v17", "v18", "v19", "v20", "v21", "v22", "v23", "v24", "v25"],
+        "next": "v26"
     },
     {
         "slug": "dessant/lock-threads",
@@ -298,8 +298,8 @@
     },
     {
         "slug": "golangci/golangci-lint-action",
-        "tags": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9"],
-        "next": "v10"
+        "tags": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10"],
+        "next": "v11"
     },
     {
         "slug": "google-github-actions/auth",
@@ -319,8 +319,8 @@
     },
     {
         "slug": "google-github-actions/upload-cloud-storage",
-        "tags": ["v1", "v2", "v3"],
-        "next": "v4"
+        "tags": ["v1", "v2", "v3", "v4"],
+        "next": "v5"
     },
     {
         "slug": "goreleaser/goreleaser-action",
@@ -486,8 +486,8 @@
     },
     {
         "slug": "treosh/lighthouse-ci-action",
-        "tags": ["v1", "v2", "v3", "v7", "v8", "v9", "v10", "v11", "v12"],
-        "next": "v13"
+        "tags": ["v1", "v2", "v3", "v7", "v8", "v9", "v10", "v11", "v12", "v13"],
+        "next": "v14"
     },
     {
         "slug": "wearerequired/lint-action",
@@ -506,8 +506,8 @@
     },
     {
         "slug": "release-drafter/release-drafter",
-        "tags": ["v5", "v6", "v7"],
-        "next": "v8"
+        "tags": ["v5", "v6", "v7", "v8"],
+        "next": "v9"
     },
     {
         "slug": "anthropics/claude-code-action",
